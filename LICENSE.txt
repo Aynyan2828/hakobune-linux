@@ -1,0 +1,79 @@
+Hakobune for Linux 利用条件
+最終更新: 2026-12-16
+
+1. 適用
+この条件は、BCNOFNe（以下「提供者」）が配布する Hakobune の Linux 版（以下「本ソフト」）に適用されます。本ソフトを入れる、または使うと、この条件に同意したものとみなします。同意できない場合は、使わずに削除してください。
+
+2. 利用の許可
+提供者は、あなたに、本ソフトを個人として無料で使う権利を許可します。あなたが自分で入れて自分で使う場合は、仕事での利用も無料です。会社・団体が、複数台や複数の人にまとめて入れる、または配る場合（組織での導入）は、事前に 11 の連絡先へお問い合わせください。この権利は、独占的ではなく、他の人に譲ることはできません。
+
+3. してはいけないこと
+(1) 本ソフトのコピーを、提供者が認めた配布の道（提供者のサイト、提供者の GitHub のリリース（github.com/Aynyan2828/hakobune-linux）、Flathub、提供者が示すパッケージ配布）以外で、他の人に配ること、売ること、貸すこと。
+(2) 本ソフトを改変すること、逆アセンブルや逆コンパイルなどで中身を調べて作り替えること。ただし、法令が許す範囲、および 4 に定める部品の条件が許す範囲は除きます。
+(3) 本ソフトを使って、法令や他人の権利に反することをすること。
+(4) Hakobune の名前・ロゴ・BCNOFNe の表示を、提供者の許可なく、自分の製品やサービスとして使うこと。
+
+4. 第三者の部品
+本ソフトには、第三者のオープンソースの部品が含まれます。それらの部品は、それぞれの利用許諾に従います。この条件の 3 は、それらの部品について、各許諾が認める権利を制限しません。部品の一覧と許諾文は、配布物に同梱の THIRD_PARTY_NOTICES に記載します。
+
+5. 権利
+本ソフトの著作権と、Hakobune の名前・ロゴの権利は、提供者に残ります。この条件は、あなたに権利を移すものではありません。送受信するあなたのファイル・文・写真の権利は、あなたに残ります。
+
+6. 無保証
+本ソフトは「現状のまま」提供します。提供者は、特定の目的への適合、正確さ、止まらずに動くこと、あなたの機器や環境で動くことを保証しません。本ソフトを使ったことで、ファイルが届かない、消える、壊れるなどの不具合が起きる可能性があるため、大事なデータは別に控えを取ってください。
+
+7. 責任の範囲
+法令が許す範囲で、提供者は、本ソフトの使用または使用できないことから生じた損害について責任を負いません。ただし、提供者に故意または重大な過失がある場合、その他、法令上責任を免れることができない場合は、この限りではありません。
+
+8. 無償であること・変更・終了
+本ソフトは無償です。提供者は、予告なく、機能の変更、配布の停止、この条件の改定をすることがあります。改定した条件は、新しい版の配布物と、案内ページに掲載し、改定後に使い続けた場合は改定に同意したものとみなします。あなたはいつでも本ソフトを削除して使うのをやめられます。提供者は、あなたがこの条件に反した場合、使う許可を終了できます。その場合、本ソフトを削除してください。
+
+9. 個人情報
+本ソフトが扱う情報は、Hakobune のプライバシーポリシー（bcnofne.com/hakobune/privacy/）に従います。
+
+10. 準拠法
+この条件は日本法に従います。
+
+11. 連絡先
+support@bcnofne.com
+
+========================================================================
+
+Hakobune for Linux — Terms of Use
+Last updated: 2026-12-16
+
+1. Scope
+These terms apply to the Linux version of Hakobune (the "Software") distributed by BCNOFNe (the "Provider"). By installing or using the Software you agree to these terms. If you do not agree, do not use it and delete it.
+
+2. Permission to use
+The Provider grants you a non-exclusive, non-transferable right to use the Software free of charge as an individual. If you install and use it yourself, that includes use for your work. If a company or organization installs or deploys it across multiple devices or for multiple people (organizational deployment), please contact the Provider first at the address in section 11.
+
+3. What you must not do
+(1) Distribute, sell or lend copies of the Software to others, except through channels the Provider has approved (the Provider's website, the Provider's GitHub releases (github.com/Aynyan2828/hakobune-linux), Flathub, and package distribution the Provider announces).
+(2) Modify the Software, or disassemble or decompile it to examine and rework it, except to the extent the law allows or the licenses of the components in section 4 allow.
+(3) Use the Software in violation of law or the rights of others.
+(4) Use the Hakobune name, logo or BCNOFNe branding for your own product or service without the Provider's permission.
+
+4. Third-party components
+The Software includes third-party open-source components. Each is governed by its own license. Section 3 does not limit the rights those licenses give you for those components. A list of components and license texts is included in the file THIRD_PARTY_NOTICES in the distribution.
+
+5. Ownership
+The copyright in the Software, and the rights in the Hakobune name and logo, remain with the Provider. These terms transfer no ownership to you. You keep all rights in the files, text and photos you send and receive.
+
+6. No warranty
+The Software is provided "as is". The Provider does not warrant fitness for a particular purpose, accuracy, uninterrupted operation, or that it will work on your devices or environment. Because files may fail to arrive, be lost or be damaged, keep separate backups of important data.
+
+7. Limit of liability
+To the extent permitted by law, the Provider is not liable for damages arising from use of, or inability to use, the Software. This does not apply where the Provider acted intentionally or with gross negligence, or where liability cannot be excluded by law.
+
+8. Free of charge; changes; termination
+The Software is free. The Provider may change features, stop distribution or revise these terms without notice. Revised terms are published with new releases and on the Software's information page; continuing to use the Software after a revision means you accept it. You may stop using and delete the Software at any time. The Provider may end your permission to use the Software if you breach these terms; in that case, delete the Software.
+
+9. Personal information
+Information handled by the Software is governed by the Hakobune privacy policy (bcnofne.com/hakobune/privacy/).
+
+10. Governing law
+These terms are governed by the laws of Japan.
+
+11. Contact
+support@bcnofne.com
